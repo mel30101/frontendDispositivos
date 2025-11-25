@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">ProyectoFinal</string>
+
+    <!-- Textos para Login -->
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="email">Email</string>
+    <string name="password">Contraseña</string>
+    <string name="login_button">Ingresar</string>
+    <string name="register_prompt">¿No tienes cuenta? Regístrate aquí</string>
+
+    <string name="register_title">Registro</string>
+    <string name="register_name">Nombre</string>
+    <string name="register_lastname">Apellido</string>
+    <string name="register_rol">Rol</string>
+    <string name="register_button">Registrar</string>
+
+    <string name="home_title">Inventario de Equipos</string>
+    <string name="fab_add_equipment">Añadir nuevo equipo</string>
+    <string name="item_brand_label">Marca:</string>
+    <string name="item_lab_label">Ubicación:</string>
+    <string name="item_status_label">Estado:</string>
+
+    <string name="form_title_create">Crear Equipo</string>
+    <string name="form_label_name">Nombre</string>
+    <string name="form_label_brand">Marca</string>
+    <string name="form_label_n_serie">Serie</string>
+    <string name="form_label_lab">Laboratorio</string>
+    <string name="form_label_status">Estado</string>
+    <string name="form_button_save">Guardar</string>
+
+    <string name="form_title_edit">Editar Equipo</string>
+
+    <string name="form_button_delete">Eliminar Equipo</string>
+    <string name="delete_dialog_title">Confirmar Eliminación</string>
+    <string name="delete_dialog_message">¿Estás seguro de que deseas eliminar este equipo? Esta acción no se puede deshacer.</string>
+    <string name="dialog_yes">Sí</string>
+    <string name="dialog_no">No</string>
+
+</resources>
